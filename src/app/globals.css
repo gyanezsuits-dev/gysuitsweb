@@ -1,26 +1,40 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ── Brand tokens ─────────────────────────────────────────── */
+@theme {
+  --color-onyx:     #141414;
+  --color-bone:     #F5F2EC;
+  --color-cognac:   #7A4E2E;
+  --color-charcoal: #3A3A38;
+  --color-slate:    #5F5E59;
+
+  --tracking-eyebrow: 0.22em;
+  --leading-display:  1.1;
+  --leading-body:     1.6;
 }
 
+/* Font families — inline avoids circular CSS var refs with next/font */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-italiana:  var(--italiana), serif;
+  --font-cormorant: var(--cormorant), serif;
+  --font-archivo:   var(--archivo), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ── Utilities ────────────────────────────────────────────── */
+@utility hairline {
+  border-width: 0.5px;
+}
+
+/* ── Base ─────────────────────────────────────────────────── */
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    background-color: var(--color-bone);
+    color: var(--color-onyx);
+    font-family: var(--archivo), sans-serif;
+    line-height: 1.6;
+  }
 }
