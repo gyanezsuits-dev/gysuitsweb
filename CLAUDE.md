@@ -30,12 +30,12 @@ NO usar dorado, ámbar, ni ningún metálico. En ningún lado.
 
 ## Tipografía
 Cargar con `next/font/google`.
-- **Italiana** → display (hero, títulos de sección). Solo tamaños grandes, tracking generoso.
-- **Cormorant Garamond** (italic) → momentos editoriales, la "voz".
-- **Archivo** → cuerpo, labels, nav, CTA.
+- **Jost** (300/400) → display, nav, labels, CTA. El peso se logra con tamaño y tracking, nunca bold pesado.
+- **Fraunces** (italic, optical size display) → momentos editoriales, la "voz".
+- **Questrial** → cuerpo y textos pequeños.
 
-Reglas: labels y eyebrows en Archivo MAYÚSCULAS con `letter-spacing` .18em–.26em.
-**Nunca aplicar `font-bold` a Archivo Black** — distorsiona las letras. El peso se logra con tracking y tamaño.
+Reglas: labels y eyebrows en Jost MAYÚSCULAS con `letter-spacing` .22em–.26em.
+El peso se logra con tamaño y tracking. Nunca `font-bold` ni pesos pesados.
 `line-height`: 1.1 display / 1.6 cuerpo. Radio de esquina: 2px. Hairlines: 0.5–1px.
 
 ## Logo

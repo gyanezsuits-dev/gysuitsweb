@@ -15,9 +15,9 @@
 
 /* Font families — inline avoids circular CSS var refs with next/font */
 @theme inline {
-  --font-italiana:  var(--italiana), serif;
-  --font-cormorant: var(--cormorant), serif;
-  --font-archivo:   var(--archivo), sans-serif;
+  --font-jost:      var(--jost), sans-serif;
+  --font-fraunces:  var(--fraunces), serif;
+  --font-questrial: var(--questrial), sans-serif;
 }
 
 /* ── Utilities ────────────────────────────────────────────── */
@@ -34,7 +34,7 @@
   body {
     background-color: var(--color-bone);
     color: var(--color-onyx);
-    font-family: var(--archivo), sans-serif;
+    font-family: var(--questrial), sans-serif;
     line-height: 1.6;
   }
 }

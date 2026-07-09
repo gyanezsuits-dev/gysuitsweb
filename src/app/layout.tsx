@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
-import { Italiana, Cormorant_Garamond, Archivo } from "next/font/google";
+import { Jost, Fraunces, Questrial } from "next/font/google";
 import "./globals.css";
 
-const italiana = Italiana({
+const jost = Jost({
+  weight: ["300", "400"],
+  subsets: ["latin"],
+  variable: "--jost",
+});
+
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  style: ["italic"],
+  axes: ["opsz"],
+  variable: "--fraunces",
+});
+
+const questrial = Questrial({
   weight: "400",
   subsets: ["latin"],
-  variable: "--italiana",
-});
-
-const cormorant = Cormorant_Garamond({
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
-  subsets: ["latin"],
-  variable: "--cormorant",
-});
-
-const archivo = Archivo({
-  weight: ["400", "500"],
-  subsets: ["latin"],
-  variable: "--archivo",
+  variable: "--questrial",
 });
 
 export const metadata: Metadata = {
@@ -32,7 +32,7 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      className={`${italiana.variable} ${cormorant.variable} ${archivo.variable}`}
+      className={`${jost.variable} ${fraunces.variable} ${questrial.variable}`}
     >
       <body className="min-h-screen">{children}</body>
     </html>
