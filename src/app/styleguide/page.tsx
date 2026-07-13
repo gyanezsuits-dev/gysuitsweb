@@ -118,7 +118,7 @@ export default function StyleguidePage() {
   };
   const item = {
     hidden: reduce ? {} : { opacity: 0, y: 24 },
-    visible: reduce ? {} : { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+    visible: reduce ? {} : { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" as const } },
   };
 
   return (
